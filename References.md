@@ -1,7 +1,5 @@
 Smart Home: References
 
-[SFPC Code Societies](http://sfpc.io/codesocieties/), Summer 2018
-
 ## Capturing Home
 * Caitlin Robinson and Ziv Schneider, [Watertight](http://www.watertight.world/)
 * coming soon
