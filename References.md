@@ -1,5 +1,4 @@
-# Smart Home: References
-
+Smart Home: References
 [SFPC Code Societies](http://sfpc.io/codesocieties/), Summer 2018
 
 ## Capturing Home
