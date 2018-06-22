@@ -1,5 +1,3 @@
-Smart Home: References
-
 ## Capturing Home
 * Caitlin Robinson and Ziv Schneider, [Watertight](http://www.watertight.world/)
 * coming soon
