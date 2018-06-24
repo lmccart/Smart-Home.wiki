@@ -3,6 +3,7 @@
 * Michael Kontopoulos, [Sigh Collector](http://www.mkontopoulos.com/portfolio/measure-of-discontent-1/) and [Removal Studies](http://www.mkontopoulos.com/portfolio/removal-studies/)
 * [NYT: Thermostats, Locks and Lights: Digital Tools of Domestic Abuse](https://www.nytimes.com/2018/06/23/technology/smart-home-devices-domestic-abuse.html)
 * Alfredo Jaar, [Lights in the City](http://www.alfredojaar.net/index1.html)
+* Nancy Nowacek, [Face Me](http://nancynowacek.com/face-me) and [Action Coding](http://nancynowacek.com/actioncoding)
 * coming soon
 
 ### House Work and Art Work
@@ -14,6 +15,7 @@
 * Faith Holland, [Porn Interventions](http://www.faithholland.com/portfolio_page/porn-interventions/)
 * Nate Hill, [Death Bear](https://vimeo.com/11638070)
 * Caitrin Lynch and Sara Hendren, [Engineering at Home](http://engineeringathome.org/)
+* Taeyoon Choi, [CPU Dumplings](https://taeyoonchoi.com/poetic-computation/cpu-dumplings/)
 
 ### Home Rituals
 * Dunne + Raby, [Placebo Project](http://www.dunneandraby.co.uk/content/projects/70/0)
