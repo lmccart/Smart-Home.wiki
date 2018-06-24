@@ -1,5 +1,6 @@
 ### Capturing Home
 * Caitlin Robinson and Ziv Schneider, [Watertight](http://www.watertight.world/)
+* [NYT: Thermostats, Locks and Lights: Digital Tools of Domestic Abuse](https://www.nytimes.com/2018/06/23/technology/smart-home-devices-domestic-abuse.html)
 * coming soon
 
 ### House Work and Art Work
