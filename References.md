@@ -5,6 +5,7 @@
 * Alfredo Jaar, [Lights in the City](http://www.alfredojaar.net/index1.html)
 * Nancy Nowacek, [Face Me](http://nancynowacek.com/face-me) and [Action Coding](http://nancynowacek.com/actioncoding)
 * Ai Weiwei, [weiweicam](http://cultofthedeadfish.blogspot.com/2012/04/ai-weiweicam.html)
+* [We Live In Public](https://en.wikipedia.org/wiki/We_Live_in_Public)
 
 
 ### House Work and Art Work
@@ -17,6 +18,7 @@
 * Nate Hill, [Death Bear](https://vimeo.com/11638070)
 * Caitrin Lynch and Sara Hendren, [Engineering at Home](http://engineeringathome.org/)
 * Taeyoon Choi, [CPU Dumplings](https://taeyoonchoi.com/poetic-computation/cpu-dumplings/)
+* Sophie Calle, [The Hotel](http://www.tate.org.uk/art/artworks/calle-the-hotel-room-47-p78300)
 
 ### Home Rituals
 * Dunne + Raby, [Placebo Project](http://www.dunneandraby.co.uk/content/projects/70/0)
