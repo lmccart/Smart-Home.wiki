@@ -1,15 +1,22 @@
 ### Capturing Home
 * Caitlin Robinson and Ziv Schneider, [Watertight](http://www.watertight.world/)
+* Michael Kontopoulos, [Sigh Collector](http://www.mkontopoulos.com/portfolio/measure-of-discontent-1/) and [Removal Studies](http://www.mkontopoulos.com/portfolio/removal-studies/)
 * [NYT: Thermostats, Locks and Lights: Digital Tools of Domestic Abuse](https://www.nytimes.com/2018/06/23/technology/smart-home-devices-domestic-abuse.html)
+* Alfredo Jaar, [Lights in the City](http://www.alfredojaar.net/index1.html)
 * coming soon
 
 ### House Work and Art Work
 * Helen Molesworth, [House Work and Art Work](http://art310-f11-hoy.wikispaces.umb.edu/file/view/Molesworth+House+Work+and+Art+Work.pdf)
+* Martha Rosler, [Semiotics of the Kitchen](https://www.youtube.com/watch?v=oDUDzSDA8q0)
+* [Kate James](http://we-make-money-not-art.com/interview_with_katherine_james/)
 * Mary Maggic, [Housewives Making Drugs](http://maggic.ooo/Housewives-Making-Drugs-2017)
 * Shawné Michaelain Holloway, [A Personal Project](http://www.shawnemichaelainholloway.com/apersonalproject/)
-* coming soon
+* Faith Holland, [Porn Interventions](http://www.faithholland.com/portfolio_page/porn-interventions/)
+* Nate Hill, [Death Bear](https://vimeo.com/11638070)
+* Caitrin Lynch and Sara Hendren, [Engineering at Home](http://engineeringathome.org/)
 
 ### Home Rituals
+* Dunne + Raby, [Placebo Project](http://www.dunneandraby.co.uk/content/projects/70/0)
 * Noam Toran, [Accessories for Lonely Men](http://noamtoran.com/NT2009/projects/accessories-for-lonely-men)
 * Philipp Schmitt, [Robotic Natives](https://philippschmitt.com/projects/robotic-natives)
 * IDPW, [The Internet Sleepover](http://idpw.org/bedroom/)
@@ -18,7 +25,10 @@
 * coming soon
 
 ### Future Home
-* coming soon
+* N55, [Manual for WALKING HOUSE](http://www.n55.dk/MANUALS/WALKINGHOUSE/walkinghouse.html)
+
+### Going Further
+* Mimi Onuoha, [Missing Datasets](https://github.com/MimiOnuoha/missing-datasets)
 
 
 
