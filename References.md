@@ -4,7 +4,7 @@
 * [NYT: Thermostats, Locks and Lights: Digital Tools of Domestic Abuse](https://www.nytimes.com/2018/06/23/technology/smart-home-devices-domestic-abuse.html)
 * Alfredo Jaar, [Lights in the City](http://www.alfredojaar.net/index1.html)
 * Nancy Nowacek, [Face Me](http://nancynowacek.com/face-me) and [Action Coding](http://nancynowacek.com/actioncoding)
-* coming soon
+
 
 ### House Work and Art Work
 * Helen Molesworth, [House Work and Art Work](http://art310-f11-hoy.wikispaces.umb.edu/file/view/Molesworth+House+Work+and+Art+Work.pdf)
