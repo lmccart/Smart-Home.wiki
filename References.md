@@ -7,6 +7,19 @@
 * Ai Weiwei, [weiweicam](http://cultofthedeadfish.blogspot.com/2012/04/ai-weiweicam.html)
 * [We Live In Public](https://en.wikipedia.org/wiki/We_Live_in_Public)
 
+### Home Rituals
+**Rituals**
+* Dunne + Raby, [Placebo Project](http://www.dunneandraby.co.uk/content/projects/70/0)
+* Philipp Schmitt, [Robotic Natives](https://philippschmitt.com/projects/robotic-natives)
+* IDPW, [The Internet Sleepover](http://idpw.org/bedroom/)
+
+**Devices**
+* Noam Toran, [Accessories for Lonely Men](http://noamtoran.com/NT2009/projects/accessories-for-lonely-men)
+
+
+### Guest and Host
+* coming soon
+
 
 ### House Work and Art Work
 * Helen Molesworth, [House Work and Art Work](http://art310-f11-hoy.wikispaces.umb.edu/file/view/Molesworth+House+Work+and+Art+Work.pdf)
@@ -19,15 +32,6 @@
 * Caitrin Lynch and Sara Hendren, [Engineering at Home](http://engineeringathome.org/)
 * Taeyoon Choi, [CPU Dumplings](https://taeyoonchoi.com/poetic-computation/cpu-dumplings/)
 * Sophie Calle, [The Hotel](http://www.tate.org.uk/art/artworks/calle-the-hotel-room-47-p78300)
-
-### Home Rituals
-* Dunne + Raby, [Placebo Project](http://www.dunneandraby.co.uk/content/projects/70/0)
-* Noam Toran, [Accessories for Lonely Men](http://noamtoran.com/NT2009/projects/accessories-for-lonely-men)
-* Philipp Schmitt, [Robotic Natives](https://philippschmitt.com/projects/robotic-natives)
-* IDPW, [The Internet Sleepover](http://idpw.org/bedroom/)
-
-### Guest and Host
-* coming soon
 
 ### Future Home
 * N55, [Manual for WALKING HOUSE](http://www.n55.dk/MANUALS/WALKINGHOUSE/walkinghouse.html)
