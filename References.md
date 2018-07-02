@@ -8,14 +8,13 @@
 * [We Live In Public](https://en.wikipedia.org/wiki/We_Live_in_Public)
 
 ### Home Rituals
-**Rituals**
-* Dunne + Raby, [Placebo Project](http://www.dunneandraby.co.uk/content/projects/70/0)
 * Philipp Schmitt, [Robotic Natives](https://philippschmitt.com/projects/robotic-natives)
 * IDPW, [The Internet Sleepover](http://idpw.org/bedroom/)
-
-**Devices**
+* Dunne + Raby, [Placebo Project](http://www.dunneandraby.co.uk/content/projects/70/0)
 * Noam Toran, [Accessories for Lonely Men](http://noamtoran.com/NT2009/projects/accessories-for-lonely-men)
-
+* Wendy Jacob, [Squeeze Chair](http://wendyjacob.net/?page_id=123)
+* Wendy Jacob, [Explorers Club](http://wendyjacob.net/?page_id=137)
+* Jae Rhim Lee, [N=1=NPK=KIMCHI=N](http://www.studiojaerhimlee.com/portfolio/n1npkkimchin/)
 
 ### Guest and Host
 * coming soon
